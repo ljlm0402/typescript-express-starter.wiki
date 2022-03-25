@@ -1,6 +1,6 @@
 ### [🏡 Home](https://github.com/ljlm0402/typescript-express-starter/wiki)
 
-### [Installation](https://github.com/ljlm0402/typescript-express-starter/wiki/Installation)
+### [⚙️ Installation](https://github.com/ljlm0402/typescript-express-starter/wiki/Installation)
 
 ### 🌈 Basics
 
