@@ -2,7 +2,7 @@
 
 ### [Installation](https://github.com/ljlm0402/typescript-express-starter/wiki/Installation)
 
-### Basics
+### 🌈 Basics
 
 - [Creating a Project](https://github.com/ljlm0402/typescript-express-starter/wiki/Creating-a-Project)
 - [Build Docker](https://github.com/ljlm0402/typescript-express-starter/wiki/Build-Docker)
